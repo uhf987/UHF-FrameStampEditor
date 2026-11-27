@@ -91,11 +91,6 @@ Video açıldıktan sonra kareler arasında alttaki film şeridi ile gezinip Klo
 
 ## .exe Olarak Paketleme (Windows)
 
-Uygulamayı PyInstaller ile tek bir Windows uygulamasına dönüştürebilirsiniz:
-
-```bash
-pip install pyinstaller
-python -m PyInstaller --noconfirm --onedir --windowed --name FrameStampEditor frame_stamp_editor.py
 ```
 
 Sonuç `dist\FrameStampEditor\` klasöründe oluşur — **klasörün tamamını** (sadece `.exe` dosyasını değil) taşımanız gerekir.
